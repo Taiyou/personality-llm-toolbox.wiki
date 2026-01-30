@@ -1,32 +1,32 @@
 # Navigation
 
 ### 入門
-- [[Home|ホーム]]
-- [[Getting-Started|はじめに]]
-- [[Installation|インストール]]
-- [[Quick-Start|クイックスタート]]
+- [ホーム](Home)
+- [はじめに](Getting-Started)
+- [インストール](Installation)
+- [クイックスタート](Quick-Start)
 
 ### APIリファレンス
-- [[LLMClient|LLMクライアント]]
-- [[PromptBuilder|プロンプト構築]]
-- [[Questionnaires|質問紙]]
-- [[Scoring|スコアリング]]
-- [[Analysis|分析]]
+- [LLMクライアント](LLMClient)
+- [プロンプト構築](PromptBuilder)
+- [質問紙](Questionnaires)
+- [スコアリング](Scoring)
+- [分析](Analysis)
 
 ### チュートリアル
-- [[Tutorial-Single-Subject|単一被験者評価]]
-- [[Tutorial-Batch-Processing|バッチ処理]]
-- [[Tutorial-Validation|妥当性検証]]
-- [[Tutorial-Custom-Prompts|カスタムプロンプト]]
+- [単一被験者評価](Tutorial-Single-Subject)
+- [バッチ処理](Tutorial-Batch-Processing)
+- [妥当性検証](Tutorial-Validation)
+- [カスタムプロンプト](Tutorial-Custom-Prompts)
 
 ### 高度なトピック
-- [[Parallel-Processing|並列処理]]
-- [[Cost-Optimization|コスト最適化]]
-- [[Model-Comparison|モデル比較]]
-- [[Psychometrics|心理測定学]]
+- [並列処理](Parallel-Processing)
+- [コスト最適化](Cost-Optimization)
+- [モデル比較](Model-Comparison)
+- [心理測定学](Psychometrics)
 
 ### リソース
-- [[FAQ|よくある質問]]
-- [[Troubleshooting|トラブルシューティング]]
-- [[References|参考文献]]
-- [[Original-Research|元論文解説]]
+- [よくある質問](FAQ)
+- [トラブルシューティング](Troubleshooting)
+- [参考文献](References)
+- [元論文解説](Original-Research)

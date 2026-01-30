@@ -21,34 +21,34 @@ LLMを使用して、日記やストリーム・オブ・コンシャスネス�
 ## クイックナビゲーション
 
 ### 入門
-- [[Getting-Started|はじめに]] - インストールと基本的な使い方
-- [[Installation|インストール]] - 詳細なインストール手順
-- [[Quick-Start|クイックスタート]] - 5分でできる最初の評価
+- [はじめに](Getting-Started) - インストールと基本的な使い方
+- [インストール](Installation) - 詳細なインストール手順
+- [クイックスタート](Quick-Start) - 5分でできる最初の評価
 
 ### APIリファレンス
-- [[LLMClient|LLMクライアント]] - APIクライアントの使い方
-- [[PromptBuilder|プロンプトビルダー]] - プロンプト構築
-- [[Questionnaires|質問紙]] - IPIP-NEO-120とNEO-FFI
-- [[Scoring|スコアリング]] - 回答マッピングとスコア計算
-- [[Analysis|分析]] - 心理測定学的分析ユーティリティ
+- [LLMクライアント](LLMClient) - APIクライアントの使い方
+- [プロンプトビルダー](PromptBuilder) - プロンプト構築
+- [質問紙](Questionnaires) - IPIP-NEO-120とNEO-FFI
+- [スコアリング](Scoring) - 回答マッピングとスコア計算
+- [分析](Analysis) - 心理測定学的分析ユーティリティ
 
 ### チュートリアル
-- [[Tutorial-Single-Subject|単一被験者の評価]]
-- [[Tutorial-Batch-Processing|バッチ処理]]
-- [[Tutorial-Validation|妥当性検証]]
-- [[Tutorial-Custom-Prompts|カスタムプロンプト]]
+- [単一被験者の評価](Tutorial-Single-Subject)
+- [バッチ処理](Tutorial-Batch-Processing)
+- [妥当性検証](Tutorial-Validation)
+- [カスタムプロンプト](Tutorial-Custom-Prompts)
 
 ### 高度なトピック
-- [[Parallel-Processing|並列処理]]
-- [[Cost-Optimization|コスト最適化]]
-- [[Model-Comparison|モデル比較]]
-- [[Psychometrics|心理測定学的背景]]
+- [並列処理](Parallel-Processing)
+- [コスト最適化](Cost-Optimization)
+- [モデル比較](Model-Comparison)
+- [心理測定学的背景](Psychometrics)
 
 ### リソース
-- [[FAQ|よくある質問]]
-- [[Troubleshooting|トラブルシューティング]]
-- [[References|参考文献]]
-- [[Original-Research|元論文の解説]]
+- [よくある質問](FAQ)
+- [トラブルシューティング](Troubleshooting)
+- [参考文献](References)
+- [元論文の解説](Original-Research)
 
 ## 研究の背景
 
