@@ -44,6 +44,9 @@ LLMを使用して、日記やストリーム・オブ・コンシャスネス�
 - [モデル比較](Model-Comparison)
 - [心理測定学的背景](Psychometrics)
 
+### 開発
+- [テスト](Testing) - テストスイートの実行方法
+
 ### リソース
 - [よくある質問](FAQ)
 - [トラブルシューティング](Troubleshooting)

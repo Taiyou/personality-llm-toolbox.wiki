@@ -25,6 +25,9 @@
 - [モデル比較](Model-Comparison)
 - [心理測定学](Psychometrics)
 
+### 開発
+- [テスト](Testing)
+
 ### リソース
 - [よくある質問](FAQ)
 - [トラブルシューティング](Troubleshooting)
